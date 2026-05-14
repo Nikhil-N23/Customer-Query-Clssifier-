@@ -1,0 +1,33 @@
+query,category
+I need a new laptop for my work.,Sales
+Where can I buy the enterprise version?,Sales
+What are the pricing plans for the premium tier?,Sales
+Can I get a discount if I buy 10 licenses?,Sales
+I want to upgrade my current subscription.,Sales
+How much does the software cost?,Sales
+Do you offer a free trial for the pro version?,Sales
+I am interested in purchasing your product.,Sales
+My bill is higher than expected this month.,Billing
+How do I update my credit card information?,Billing
+I was charged twice for my subscription.,Billing
+Where can I download my invoice?,Billing
+Can I change my billing cycle to annual?,Billing
+My payment failed - how do I retry?,Billing
+I need a refund for last month's charge.,Billing
+Why was I charged a late fee?,Billing
+The application keeps crashing when I open it.,Technical
+How do I reset my password?,Technical
+I am getting a 500 internal server error.,Technical
+The software is very slow today.,Technical
+How do I integrate this with my existing API?,Technical
+I cannot log in to my account.,Technical
+Where are the logs located?,Technical
+The export feature is not working properly.,Technical
+What are your business hours?,General
+Where is your company located?,General
+How can I contact customer support?,General
+Do you have a mailing address?,General
+What is your privacy policy?,General
+Can I speak to a human agent?,General
+Are you open on weekends?,General
+Where can I find the user manual?,General
